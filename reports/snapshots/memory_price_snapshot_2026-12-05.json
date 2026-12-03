@@ -1,0 +1,854 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "basis_date": "2026-12-05",
+  "run_date": "2026-12-04",
+  "query_time": "2026-12-04 06:03 KST",
+  "exchange_rate": {
+    "value": 1318.63,
+    "source": "Yahoo Finance USDKRW=X",
+    "source_url": "https://finance.yahoo.com/quote/USDKRW=X",
+    "last_update": "2026-12-04 06:03 KST",
+    "status": "확인"
+  },
+  "records": [
+    {
+      "label": "DDR3 칩",
+      "group": "DRAM",
+      "numeric_value": 13.765,
+      "value_unit": "USD",
+      "certainty_status": "확인",
+      "current": "$13.765 (약 18,151원)",
+      "query_source": "2026-12-04 06:03 KST · DRAMeXchange 공개표",
+      "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+      "last_update": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR3 4Gb 512Mx8 1600/1866",
+      "yoy_pct": 284.92729306487695,
+      "yoy_status": "확인",
+      "yoy_source": "Internet Archive DRAMeXchange 공개표 캡처",
+      "yoy_source_url": "https://web.archive.org/web/20251205111947id_/https://www.dramexchange.com/",
+      "yoy_reference": "캡처 2025-12-05 20:19 KST, 원문 Last Update 별도 없음, 항목 DDR3 4Gb 512Mx8 1600/1866",
+      "trend_points": [
+        {
+          "label": "2026-03",
+          "value": 5.862,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260304232211id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-03-05 08:22 KST, 항목 DDR3 4Gb 512Mx8 1600/1866"
+        },
+        {
+          "label": "25-12",
+          "value": 3.576,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20251205111947id_/https://www.dramexchange.com/",
+          "reference": "캡처 2025-12-05 20:19 KST, 항목 DDR3 4Gb 512Mx8 1600/1866"
+        },
+        {
+          "label": "26-01",
+          "value": 4.023,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260102191338id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-01-03 04:13 KST, 항목 DDR3 4Gb 512Mx8 1600/1866"
+        },
+        {
+          "label": "26-02",
+          "value": 5.4,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260202035548id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-02-02 12:55 KST, 항목 DDR3 4Gb 512Mx8 1600/1866"
+        },
+        {
+          "label": "26-03",
+          "value": 6.038,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260306175018id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-03-07 02:50 KST, 항목 DDR3 4Gb 512Mx8 1600/1866"
+        },
+        {
+          "label": "26-04",
+          "value": 7.625,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260401095412id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-04-01 18:54 KST, 항목 DDR3 4Gb 512Mx8 1600/1866"
+        },
+        {
+          "label": "26-05",
+          "value": 8.988,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260516082121id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-05-16 17:21 KST, 항목 DDR3 4Gb 512Mx8 1600/1866"
+        },
+        {
+          "label": "26-06",
+          "value": 10.314,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260609172718id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-06-10 02:27 KST, 항목 DDR3 4Gb 512Mx8 1600/1866"
+        },
+        {
+          "label": "26-07",
+          "value": 13.429,
+          "source": "2026-07-26 07:25 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR3 4Gb 512Mx8 1600/1866"
+        },
+        {
+          "label": "26-08",
+          "value": 13.947,
+          "source": "2026-08-25 06:52 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR3 4Gb 512Mx8 1600/1866"
+        },
+        {
+          "label": "26-09",
+          "value": 13.768,
+          "source": "2026-09-24 08:49 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR3 4Gb 512Mx8 1600/1866"
+        },
+        {
+          "label": "26-10",
+          "value": 13.842,
+          "source": "2026-10-24 08:54 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR3 4Gb 512Mx8 1600/1866"
+        },
+        {
+          "label": "26-11",
+          "value": 13.771,
+          "source": "2026-11-23 10:52 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR3 4Gb 512Mx8 1600/1866"
+        },
+        {
+          "label": "26-12",
+          "value": 13.765,
+          "source": "2026-12-04 06:03 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR3 4Gb 512Mx8 1600/1866"
+        }
+      ]
+    },
+    {
+      "label": "DDR4 칩",
+      "group": "DRAM",
+      "numeric_value": 73.875,
+      "value_unit": "USD",
+      "certainty_status": "확인",
+      "current": "$73.875 (약 97,414원)",
+      "query_source": "2026-12-04 06:03 KST · DRAMeXchange 공개표",
+      "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+      "last_update": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR4 16Gb (2Gx8) 3200",
+      "yoy_pct": 58.87096774193547,
+      "yoy_status": "확인",
+      "yoy_source": "Internet Archive DRAMeXchange 공개표 캡처",
+      "yoy_source_url": "https://web.archive.org/web/20251205111947id_/https://www.dramexchange.com/",
+      "yoy_reference": "캡처 2025-12-05 20:19 KST, 원문 Last Update 별도 없음, 항목 DDR4 16Gb (2Gx8)3200",
+      "trend_points": [
+        {
+          "label": "2026-03",
+          "value": 77.159,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260304232211id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-03-05 08:22 KST, 항목 DDR4 16Gb (2Gx8) 3200"
+        },
+        {
+          "label": "25-12",
+          "value": 46.5,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20251205111947id_/https://www.dramexchange.com/",
+          "reference": "캡처 2025-12-05 20:19 KST, 항목 DDR4 16Gb (2Gx8)3200"
+        },
+        {
+          "label": "26-01",
+          "value": 65.561,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260102191338id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-01-03 04:13 KST, 항목 DDR4 16Gb (2Gx8)3200"
+        },
+        {
+          "label": "26-02",
+          "value": 77.705,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260202035548id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-02-02 12:55 KST, 항목 DDR4 16Gb (2Gx8) 3200"
+        },
+        {
+          "label": "26-03",
+          "value": 77.436,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260306175018id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-03-07 02:50 KST, 항목 DDR4 16Gb (2Gx8) 3200"
+        },
+        {
+          "label": "26-04",
+          "value": 74.0,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260401095412id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-04-01 18:54 KST, 항목 DDR4 16Gb (2Gx8) 3200"
+        },
+        {
+          "label": "26-05",
+          "value": 58.238,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260516082121id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-05-16 17:21 KST, 항목 DDR4 16Gb (2Gx8) 3200"
+        },
+        {
+          "label": "26-06",
+          "value": 64.875,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260609172718id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-06-10 02:27 KST, 항목 DDR4 16Gb (2Gx8) 3200"
+        },
+        {
+          "label": "26-07",
+          "value": 83.25,
+          "source": "2026-07-26 07:25 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR4 16Gb (2Gx8) 3200"
+        },
+        {
+          "label": "26-08",
+          "value": 91.317,
+          "source": "2026-08-25 06:52 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR4 16Gb (2Gx8) 3200"
+        },
+        {
+          "label": "26-09",
+          "value": 84.375,
+          "source": "2026-09-24 08:49 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR4 16Gb (2Gx8) 3200"
+        },
+        {
+          "label": "26-10",
+          "value": 82.87,
+          "source": "2026-10-24 08:54 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR4 16Gb (2Gx8) 3200"
+        },
+        {
+          "label": "26-11",
+          "value": 78.625,
+          "source": "2026-11-23 10:52 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR4 16Gb (2Gx8) 3200"
+        },
+        {
+          "label": "26-12",
+          "value": 73.875,
+          "source": "2026-12-04 06:03 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR4 16Gb (2Gx8) 3200"
+        }
+      ]
+    },
+    {
+      "label": "DDR5 칩",
+      "group": "DRAM",
+      "numeric_value": 58.3,
+      "value_unit": "USD",
+      "certainty_status": "확인",
+      "current": "$58.300 (약 76,876원)",
+      "query_source": "2026-12-04 06:03 KST · DRAMeXchange 공개표",
+      "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+      "last_update": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR5 16Gb (2Gx8) 4800/5600",
+      "yoy_pct": 121.39520753427257,
+      "yoy_status": "확인",
+      "yoy_source": "Internet Archive DRAMeXchange 공개표 캡처",
+      "yoy_source_url": "https://web.archive.org/web/20251205111947id_/https://www.dramexchange.com/",
+      "yoy_reference": "캡처 2025-12-05 20:19 KST, 원문 Last Update 별도 없음, 항목 DDR5 16G (2Gx8) 4800/5600",
+      "trend_points": [
+        {
+          "label": "2026-03",
+          "value": 39.2,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260304232211id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-03-05 08:22 KST, 항목 DDR5 16Gb (2Gx8) 4800/5600"
+        },
+        {
+          "label": "25-12",
+          "value": 26.333,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20251205111947id_/https://www.dramexchange.com/",
+          "reference": "캡처 2025-12-05 20:19 KST, 항목 DDR5 16G (2Gx8) 4800/5600"
+        },
+        {
+          "label": "26-01",
+          "value": 29.803,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260102191338id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-01-03 04:13 KST, 항목 DDR5 16G (2Gx8) 4800/5600"
+        },
+        {
+          "label": "26-02",
+          "value": 38.167,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260202035548id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-02-02 12:55 KST, 항목 DDR5 16Gb (2Gx8) 4800/5600"
+        },
+        {
+          "label": "26-03",
+          "value": 39.667,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260306175018id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-03-07 02:50 KST, 항목 DDR5 16Gb (2Gx8) 4800/5600"
+        },
+        {
+          "label": "26-04",
+          "value": 37.067,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260401095412id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-04-01 18:54 KST, 항목 DDR5 16Gb (2Gx8) 4800/5600"
+        },
+        {
+          "label": "26-05",
+          "value": 41.167,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260516082121id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-05-16 17:21 KST, 항목 DDR5 16Gb (2Gx8) 4800/5600"
+        },
+        {
+          "label": "26-06",
+          "value": 44.0,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260609172718id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-06-10 02:27 KST, 항목 DDR5 16Gb (2Gx8) 4800/5600"
+        },
+        {
+          "label": "26-07",
+          "value": 50.833,
+          "source": "2026-07-26 07:25 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR5 16Gb (2Gx8) 4800/5600"
+        },
+        {
+          "label": "26-08",
+          "value": 54.167,
+          "source": "2026-08-25 06:52 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR5 16Gb (2Gx8) 4800/5600"
+        },
+        {
+          "label": "26-09",
+          "value": 57.5,
+          "source": "2026-09-24 08:49 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR5 16Gb (2Gx8) 4800/5600"
+        },
+        {
+          "label": "26-10",
+          "value": 61.267,
+          "source": "2026-10-24 08:54 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR5 16Gb (2Gx8) 4800/5600"
+        },
+        {
+          "label": "26-11",
+          "value": 60.667,
+          "source": "2026-11-23 10:52 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR5 16Gb (2Gx8) 4800/5600"
+        },
+        {
+          "label": "26-12",
+          "value": 58.3,
+          "source": "2026-12-04 06:03 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR5 16Gb (2Gx8) 4800/5600"
+        }
+      ]
+    },
+    {
+      "label": "DDR4 모듈",
+      "group": "DRAM",
+      "numeric_value": 163.059,
+      "value_unit": "USD",
+      "certainty_status": "확인",
+      "current": "$163.059 (약 215,014원)",
+      "query_source": "2026-12-04 06:03 KST · DRAMeXchange 공개표",
+      "source_url": "https://www.dramexchange.com/Price/Module_Spot",
+      "last_update": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR4 UDIMM 16GB 3200",
+      "yoy_pct": 197.09751475839954,
+      "yoy_status": "확인",
+      "yoy_source": "Internet Archive DRAMeXchange 공개표 캡처",
+      "yoy_source_url": "https://web.archive.org/web/20251205111947id_/https://www.dramexchange.com/",
+      "yoy_reference": "캡처 2025-12-05 20:19 KST, 원문 Last Update 별도 없음, 항목 DDR4 UDIMM 16GB 3200",
+      "trend_points": [
+        {
+          "label": "2026-03",
+          "value": 122.667,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260304232211id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-03-05 08:22 KST, 항목 DDR4 UDIMM 16GB 3200"
+        },
+        {
+          "label": "25-12",
+          "value": 54.884,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20251205111947id_/https://www.dramexchange.com/",
+          "reference": "캡처 2025-12-05 20:19 KST, 항목 DDR4 UDIMM 16GB 3200"
+        },
+        {
+          "label": "26-01",
+          "value": 79.6,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260102191338id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-01-03 04:13 KST, 항목 DDR4 UDIMM 16GB 3200"
+        },
+        {
+          "label": "26-02",
+          "value": 99.667,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260202035548id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-02-02 12:55 KST, 항목 DDR4 UDIMM 16GB 3200"
+        },
+        {
+          "label": "26-03",
+          "value": 122.667,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260306175018id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-03-07 02:50 KST, 항목 DDR4 UDIMM 16GB 3200"
+        },
+        {
+          "label": "26-04",
+          "value": 143.333,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260401095412id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-04-01 18:54 KST, 항목 DDR4 UDIMM 16GB 3200"
+        },
+        {
+          "label": "26-05",
+          "value": 148.435,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260516082121id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-05-16 17:21 KST, 항목 DDR4 UDIMM 16GB 3200"
+        },
+        {
+          "label": "26-06",
+          "value": 150.087,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260609172718id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-06-10 02:27 KST, 항목 DDR4 UDIMM 16GB 3200"
+        },
+        {
+          "label": "26-07",
+          "value": 154.4,
+          "source": "2026-07-26 07:25 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Module_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR4 UDIMM 16GB 3200"
+        },
+        {
+          "label": "26-08",
+          "value": 162.2,
+          "source": "2026-08-25 06:52 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Module_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR4 UDIMM 16GB 3200"
+        },
+        {
+          "label": "26-09",
+          "value": 164.3,
+          "source": "2026-09-24 08:49 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Module_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR4 UDIMM 16GB 3200"
+        },
+        {
+          "label": "26-10",
+          "value": 165.9,
+          "source": "2026-10-24 08:54 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Module_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR4 UDIMM 16GB 3200"
+        },
+        {
+          "label": "26-11",
+          "value": 164.158,
+          "source": "2026-11-23 10:52 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Module_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR4 UDIMM 16GB 3200"
+        },
+        {
+          "label": "26-12",
+          "value": 163.059,
+          "source": "2026-12-04 06:03 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Module_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR4 UDIMM 16GB 3200"
+        }
+      ]
+    },
+    {
+      "label": "DDR5 모듈",
+      "group": "DRAM",
+      "numeric_value": 244.333,
+      "value_unit": "USD",
+      "certainty_status": "확인",
+      "current": "$244.333 (약 322,185원)",
+      "query_source": "2026-12-04 06:03 KST · DRAMeXchange 공개표",
+      "source_url": "https://www.dramexchange.com/Price/Module_Spot",
+      "last_update": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR5 UDIMM 16GB 4800/5600",
+      "yoy_pct": 112.46347826086955,
+      "yoy_status": "확인",
+      "yoy_source": "Internet Archive DRAMeXchange 공개표 캡처",
+      "yoy_source_url": "https://web.archive.org/web/20251205111947id_/https://www.dramexchange.com/",
+      "yoy_reference": "캡처 2025-12-05 20:19 KST, 원문 Last Update 별도 없음, 항목 DDR5 UDIMM 16GB 4800/5600",
+      "trend_points": [
+        {
+          "label": "2026-03",
+          "value": 245.0,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260304232211id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-03-05 08:22 KST, 항목 DDR5 UDIMM 16GB 4800/5600"
+        },
+        {
+          "label": "25-12",
+          "value": 115.0,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20251205111947id_/https://www.dramexchange.com/",
+          "reference": "캡처 2025-12-05 20:19 KST, 항목 DDR5 UDIMM 16GB 4800/5600"
+        },
+        {
+          "label": "26-01",
+          "value": 142.5,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260102191338id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-01-03 04:13 KST, 항목 DDR5 UDIMM 16GB 4800/5600"
+        },
+        {
+          "label": "26-02",
+          "value": 215.0,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260202035548id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-02-02 12:55 KST, 항목 DDR5 UDIMM 16GB 4800/5600"
+        },
+        {
+          "label": "26-03",
+          "value": 245.0,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260306175018id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-03-07 02:50 KST, 항목 DDR5 UDIMM 16GB 4800/5600"
+        },
+        {
+          "label": "26-04",
+          "value": 232.5,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260401095412id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-04-01 18:54 KST, 항목 DDR5 UDIMM 16GB 4800/5600"
+        },
+        {
+          "label": "26-05",
+          "value": 215.5,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260516082121id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-05-16 17:21 KST, 항목 DDR5 UDIMM 16GB 4800/5600"
+        },
+        {
+          "label": "26-06",
+          "value": 211.0,
+          "source": "Internet Archive DRAMeXchange 공개표 캡처",
+          "source_url": "https://web.archive.org/web/20260609172718id_/https://www.dramexchange.com/",
+          "reference": "캡처 2026-06-10 02:27 KST, 항목 DDR5 UDIMM 16GB 4800/5600"
+        },
+        {
+          "label": "26-07",
+          "value": 209.0,
+          "source": "2026-07-26 07:25 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Module_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR5 UDIMM 16GB 4800/5600"
+        },
+        {
+          "label": "26-08",
+          "value": 227.5,
+          "source": "2026-08-25 06:52 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Module_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR5 UDIMM 16GB 4800/5600"
+        },
+        {
+          "label": "26-09",
+          "value": 235.667,
+          "source": "2026-09-24 08:49 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Module_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR5 UDIMM 16GB 4800/5600"
+        },
+        {
+          "label": "26-10",
+          "value": 239.0,
+          "source": "2026-10-24 08:54 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Module_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR5 UDIMM 16GB 4800/5600"
+        },
+        {
+          "label": "26-11",
+          "value": 245.0,
+          "source": "2026-11-23 10:52 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Module_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR5 UDIMM 16GB 4800/5600"
+        },
+        {
+          "label": "26-12",
+          "value": 244.333,
+          "source": "2026-12-04 06:03 KST · DRAMeXchange 공개표",
+          "source_url": "https://www.dramexchange.com/Price/Module_Spot",
+          "reference": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR5 UDIMM 16GB 4800/5600"
+        }
+      ]
+    },
+    {
+      "label": "DRAM 계약가",
+      "group": "DRAM",
+      "numeric_value": 170.0,
+      "value_unit": "USD",
+      "certainty_status": "확인",
+      "current": "$170.000 (약 224,167원)",
+      "query_source": "2026-12-04 06:03 KST · DRAMeXchange HomePrice NationalDramContract",
+      "source_url": "https://www.dramexchange.com/Price/NationalContractDramDetail",
+      "last_update": "2026-10-30 15:00:00",
+      "yoy_pct": 439.6825396825397,
+      "yoy_status": "확인",
+      "yoy_source": "Internet Archive DRAMeXchange HomePrice NationalDramContract 캡처",
+      "yoy_source_url": "https://web.archive.org/web/20251205111955id_/https://www.dramexchange.com/Home/HomePrice?Source=NationalDramContract&rnd=1764933595000",
+      "yoy_reference": "원문 2025-10-31 16:00:00, 캡처 2025-12-05 20:19 KST",
+      "trend_points": [
+        {
+          "label": "25-10",
+          "value": 31.5,
+          "source": "Internet Archive DRAMeXchange HomePrice NationalDramContract 캡처",
+          "source_url": "https://web.archive.org/web/20251205111955id_/https://www.dramexchange.com/Home/HomePrice?Source=NationalDramContract&rnd=1764933595000",
+          "reference": "원문 2025-10-31 16:00:00, 캡처 2025-12-05 20:19 KST"
+        },
+        {
+          "label": "26-02",
+          "value": 85.0,
+          "source": "Internet Archive DRAMeXchange HomePrice NationalDramContract 캡처",
+          "source_url": "https://web.archive.org/web/20260401054929id_/https://dramexchange.com/Home/HomePrice?Source=NationalDramContract&rnd=1774376498000",
+          "reference": "원문 2026-02-26 10:00:00, 캡처 2026-04-01 14:49 KST"
+        },
+        {
+          "label": "26-06",
+          "value": 119.0,
+          "source": "Internet Archive DRAMeXchange HomePrice NationalDramContract 캡처",
+          "source_url": "https://web.archive.org/web/20260730232050id_/https://dramexchange.com/Home/HomePrice?Source=NationalDramContract&rnd=1785453649000",
+          "reference": "원문 2026-06-30 11:00:00, 캡처 2026-07-31 08:20 KST"
+        },
+        {
+          "label": "26-12",
+          "value": 170.0,
+          "source": "2026-12-04 06:03 KST · DRAMeXchange HomePrice NationalDramContract",
+          "source_url": "https://www.dramexchange.com/Price/NationalContractDramDetail",
+          "reference": "2026-10-30 15:00:00"
+        }
+      ]
+    },
+    {
+      "label": "NAND 웨이퍼",
+      "group": "NAND/SSD",
+      "numeric_value": null,
+      "value_unit": "",
+      "certainty_status": "확인 불가",
+      "current": "확인 불가",
+      "query_source": "2026-12-04 06:03 KST · DRAMeXchange 공개표",
+      "source_url": "https://www.dramexchange.com/",
+      "last_update": "확인 불가",
+      "yoy_pct": null,
+      "yoy_status": "현재 직접치 부족",
+      "yoy_source": "",
+      "yoy_source_url": "",
+      "yoy_reference": "",
+      "trend_points": []
+    },
+    {
+      "label": "NAND 계약가",
+      "group": "NAND/SSD",
+      "numeric_value": 30.608,
+      "value_unit": "USD",
+      "certainty_status": "확인",
+      "current": "$30.608 (약 40,361원)",
+      "query_source": "2026-12-04 06:03 KST · DRAMeXchange HomePrice NationalFlashContract",
+      "source_url": "https://www.dramexchange.com/Price/NationalContractFlashDetail",
+      "last_update": "2026-10-30 10:00:00",
+      "yoy_pct": 603.632183908046,
+      "yoy_status": "확인",
+      "yoy_source": "Internet Archive DRAMeXchange HomePrice NationalFlashContract 캡처",
+      "yoy_source_url": "https://web.archive.org/web/20251205111956id_/https://www.dramexchange.com/Home/HomePrice?Source=NationalFlashContract&rnd=1764933596000",
+      "yoy_reference": "원문 2025-10-31 11:00:00, 캡처 2025-12-05 20:19 KST",
+      "trend_points": [
+        {
+          "label": "25-10",
+          "value": 4.35,
+          "source": "Internet Archive DRAMeXchange HomePrice NationalFlashContract 캡처",
+          "source_url": "https://web.archive.org/web/20251205111956id_/https://www.dramexchange.com/Home/HomePrice?Source=NationalFlashContract&rnd=1764933596000",
+          "reference": "원문 2025-10-31 11:00:00, 캡처 2025-12-05 20:19 KST"
+        },
+        {
+          "label": "26-02",
+          "value": 12.665,
+          "source": "Internet Archive DRAMeXchange HomePrice NationalFlashContract 캡처",
+          "source_url": "https://web.archive.org/web/20260328225908id_/https://www.dramexchange.com/Home/HomePrice?Source=NationalFlashContract&rnd=1645506508000",
+          "reference": "원문 2026-02-26 15:00:00, 캡처 2026-03-29 07:59 KST"
+        },
+        {
+          "label": "26-05",
+          "value": 26.508,
+          "source": "Internet Archive DRAMeXchange HomePrice NationalFlashContract 캡처",
+          "source_url": "https://web.archive.org/web/20260728102205id_/https://dramexchange.com/Home/HomePrice?Source=NationalFlashContract&rnd=1785234124000",
+          "reference": "원문 2026-05-29 10:00:00, 캡처 2026-07-28 19:22 KST"
+        },
+        {
+          "label": "26-06",
+          "value": 28.82,
+          "source": "Internet Archive DRAMeXchange HomePrice NationalFlashContract 캡처",
+          "source_url": "https://web.archive.org/web/20260730232050id_/https://dramexchange.com/Home/HomePrice?Source=NationalFlashContract&rnd=1785453650000",
+          "reference": "원문 2026-06-30 10:00:00, 캡처 2026-07-31 08:20 KST"
+        },
+        {
+          "label": "26-08",
+          "value": 30.475,
+          "source": "Internet Archive DRAMeXchange HomePrice NationalFlashContract 캡처",
+          "source_url": "https://web.archive.org/web/20261013142902id_/https://www.dramexchange.com/Home/HomePrice?Source=NationalFlashContract&rnd=1791901742000",
+          "reference": "원문 2026-08-31 18:00:00, 캡처 2026-10-13 23:29 KST"
+        },
+        {
+          "label": "26-11",
+          "value": 30.608,
+          "source": "2026-11-29 11:23 KST · DRAMeXchange HomePrice NationalFlashContract",
+          "source_url": "https://www.dramexchange.com/Price/NationalContractFlashDetail",
+          "reference": "2026-10-30 10:00:00"
+        },
+        {
+          "label": "26-12",
+          "value": 30.608,
+          "source": "2026-12-04 06:03 KST · DRAMeXchange HomePrice NationalFlashContract",
+          "source_url": "https://www.dramexchange.com/Price/NationalContractFlashDetail",
+          "reference": "2026-10-30 10:00:00"
+        }
+      ]
+    },
+    {
+      "label": "PC-client OEM SSD 계약가",
+      "group": "NAND/SSD",
+      "numeric_value": null,
+      "value_unit": "",
+      "certainty_status": "지연/불일치 있음",
+      "current": "지연/불일치 있음",
+      "query_source": "2026-12-04 06:03 KST · DRAMeXchange HomePrice PCC",
+      "source_url": "https://www.dramexchange.com/Price/PCClientOEMSSD",
+      "last_update": "2026-08-05 11:00:00",
+      "yoy_pct": null,
+      "yoy_status": "현재 직접치 부족",
+      "yoy_source": "",
+      "yoy_source_url": "",
+      "yoy_reference": "",
+      "trend_points": []
+    },
+    {
+      "label": "SSD street price",
+      "group": "NAND/SSD",
+      "numeric_value": 254.495,
+      "value_unit": "USD",
+      "certainty_status": "확인",
+      "current": "$254.495 (약 335,585원)",
+      "query_source": "2026-12-04 06:03 KST · DRAMeXchange HomePrice SSD",
+      "source_url": "https://www.dramexchange.com/Price/SSD_Street",
+      "last_update": "2026-11-27 13:00:00",
+      "yoy_pct": null,
+      "yoy_status": "전년 직접치 부족",
+      "yoy_source": "",
+      "yoy_source_url": "",
+      "yoy_reference": "",
+      "trend_points": [
+        {
+          "label": "26-07",
+          "value": 239.16,
+          "source": "2026-07-26 07:25 KST · DRAMeXchange HomePrice SSD",
+          "source_url": "https://www.dramexchange.com/Price/SSD_Street",
+          "reference": "2026-07-17 10:30:00"
+        },
+        {
+          "label": "26-08",
+          "value": 239.435,
+          "source": "2026-08-25 06:52 KST · DRAMeXchange HomePrice SSD",
+          "source_url": "https://www.dramexchange.com/Price/SSD_Street",
+          "reference": "2026-08-14 13:00:00"
+        },
+        {
+          "label": "26-09",
+          "value": 239.99,
+          "source": "2026-09-24 08:49 KST · DRAMeXchange HomePrice SSD",
+          "source_url": "https://www.dramexchange.com/Price/SSD_Street",
+          "reference": "2026-09-11 13:00:00"
+        },
+        {
+          "label": "26-10",
+          "value": 249.99,
+          "source": "2026-10-24 08:54 KST · DRAMeXchange HomePrice SSD",
+          "source_url": "https://www.dramexchange.com/Price/SSD_Street",
+          "reference": "2026-10-16 10:30:00"
+        },
+        {
+          "label": "26-11",
+          "value": 259.99,
+          "source": "2026-11-23 10:52 KST · DRAMeXchange HomePrice SSD",
+          "source_url": "https://www.dramexchange.com/Price/SSD_Street",
+          "reference": "2026-11-13 14:00:00"
+        },
+        {
+          "label": "26-12",
+          "value": 254.495,
+          "source": "2026-12-04 06:03 KST · DRAMeXchange HomePrice SSD",
+          "source_url": "https://www.dramexchange.com/Price/SSD_Street",
+          "reference": "2026-11-27 13:00:00"
+        }
+      ]
+    },
+    {
+      "label": "소매 메모리",
+      "group": "소매",
+      "numeric_value": null,
+      "value_unit": "",
+      "certainty_status": "확인 불가",
+      "current": "확인 불가: HTTPError",
+      "query_source": "2026-12-04 06:03 KST · Danawa prod 가격비교 · 삼성전자 DDR5-5600 32GB",
+      "source_url": "https://prod.danawa.com/info/?pcode=20644043",
+      "last_update": "확인 불가: HTTPError",
+      "yoy_pct": null,
+      "yoy_status": "현재 직접치 부족",
+      "yoy_source": "",
+      "yoy_source_url": "",
+      "yoy_reference": "",
+      "trend_points": []
+    },
+    {
+      "label": "소매 HDD",
+      "group": "소매",
+      "numeric_value": null,
+      "value_unit": "",
+      "certainty_status": "확인 불가",
+      "current": "확인 불가: HTTPError",
+      "query_source": "2026-12-04 06:03 KST · Danawa prod 가격비교 · Seagate BarraCuda 8TB",
+      "source_url": "https://prod.danawa.com/info/?pcode=5764992",
+      "last_update": "확인 불가: HTTPError",
+      "yoy_pct": null,
+      "yoy_status": "현재 직접치 부족",
+      "yoy_source": "",
+      "yoy_source_url": "",
+      "yoy_reference": "",
+      "trend_points": []
+    },
+    {
+      "label": "소매 SSD",
+      "group": "소매",
+      "numeric_value": null,
+      "value_unit": "",
+      "certainty_status": "확인 불가",
+      "current": "확인 불가: HTTPError",
+      "query_source": "2026-12-04 06:03 KST · Danawa prod 가격비교 · Samsung 990 PRO 1TB",
+      "source_url": "https://prod.danawa.com/info/?pcode=18297002",
+      "last_update": "확인 불가: HTTPError",
+      "yoy_pct": null,
+      "yoy_status": "현재 직접치 부족",
+      "yoy_source": "",
+      "yoy_source_url": "",
+      "yoy_reference": "",
+      "trend_points": []
+    }
+  ]
+}
