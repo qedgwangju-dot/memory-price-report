@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "query_time": "2026-12-04 06:03 KST",
+  "query_time": "2026-12-04 19:43 KST",
   "source": "PCPartPicker Price Trends",
   "status": "확인 불가",
   "numeric_value_policy": "PCPartPicker Trends HTML exposes rendered PNG chart URLs and titles, not raw numeric time-series values. Pixel-digitized chart values are not used as latest values, YoY inputs, or verdict inputs.",
@@ -8,7 +8,7 @@
     {
       "category": "memory",
       "url": "https://pcpartpicker.com/trends/price/memory/",
-      "query_time": "2026-12-04 06:03 KST",
+      "query_time": "2026-12-04 19:43 KST",
       "collection_method": "webpage HTML parsed for h3/img chart metadata",
       "status": "확인 불가: HTTPError",
       "notes": [],
@@ -18,7 +18,7 @@
     {
       "category": "storage",
       "url": "https://pcpartpicker.com/trends/price/internal-hard-drive/",
-      "query_time": "2026-12-04 06:03 KST",
+      "query_time": "2026-12-04 19:43 KST",
       "collection_method": "webpage HTML parsed for h3/img chart metadata",
       "status": "확인 불가: HTTPError",
       "notes": [],

@@ -164,7 +164,7 @@
         {
           "label": "DDR3",
           "certainty_status": "확인",
-          "query_source": "2026-12-04 06:03 KST · DRAMeXchange 공개표",
+          "query_source": "2026-12-04 19:43 KST · DRAMeXchange 공개표",
           "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
           "last_update": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR3 4Gb 512Mx8 1600/1866",
           "yoy_status": "확인",
@@ -174,7 +174,7 @@
         {
           "label": "DDR4",
           "certainty_status": "확인",
-          "query_source": "2026-12-04 06:03 KST · DRAMeXchange 공개표",
+          "query_source": "2026-12-04 19:43 KST · DRAMeXchange 공개표",
           "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
           "last_update": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR4 16Gb (2Gx8) 3200",
           "yoy_status": "확인",
@@ -184,7 +184,7 @@
         {
           "label": "DDR5",
           "certainty_status": "확인",
-          "query_source": "2026-12-04 06:03 KST · DRAMeXchange 공개표",
+          "query_source": "2026-12-04 19:43 KST · DRAMeXchange 공개표",
           "source_url": "https://www.dramexchange.com/Price/Dram_Spot",
           "last_update": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR5 16Gb (2Gx8) 4800/5600",
           "yoy_status": "확인",
@@ -194,7 +194,7 @@
         {
           "label": "DDR4 모듈",
           "certainty_status": "확인",
-          "query_source": "2026-12-04 06:03 KST · DRAMeXchange 공개표",
+          "query_source": "2026-12-04 19:43 KST · DRAMeXchange 공개표",
           "source_url": "https://www.dramexchange.com/Price/Module_Spot",
           "last_update": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR4 UDIMM 16GB 3200",
           "yoy_status": "확인",
@@ -204,7 +204,7 @@
         {
           "label": "DDR5 모듈",
           "certainty_status": "확인",
-          "query_source": "2026-12-04 06:03 KST · DRAMeXchange 공개표",
+          "query_source": "2026-12-04 19:43 KST · DRAMeXchange 공개표",
           "source_url": "https://www.dramexchange.com/Price/Module_Spot",
           "last_update": "홈 공개표, 원문 Last Update 별도 없음, 항목 DDR5 UDIMM 16GB 4800/5600",
           "yoy_status": "확인",
@@ -214,7 +214,7 @@
         {
           "label": "DRAM 계약",
           "certainty_status": "확인",
-          "query_source": "2026-12-04 06:03 KST · DRAMeXchange HomePrice NationalDramContract",
+          "query_source": "2026-12-04 19:43 KST · DRAMeXchange HomePrice NationalDramContract",
           "source_url": "https://www.dramexchange.com/Price/NationalContractDramDetail",
           "last_update": "2026-10-30 15:00:00",
           "yoy_status": "확인",
@@ -224,7 +224,7 @@
         {
           "label": "NAND 웨이퍼",
           "certainty_status": "확인 불가",
-          "query_source": "2026-12-04 06:03 KST · DRAMeXchange 공개표",
+          "query_source": "2026-12-04 19:43 KST · DRAMeXchange 공개표",
           "source_url": "https://www.dramexchange.com/",
           "last_update": "확인 불가",
           "yoy_status": "현재 직접치 부족",
@@ -234,7 +234,7 @@
         {
           "label": "NAND",
           "certainty_status": "확인",
-          "query_source": "2026-12-04 06:03 KST · DRAMeXchange HomePrice NationalFlashContract",
+          "query_source": "2026-12-04 19:43 KST · DRAMeXchange HomePrice NationalFlashContract",
           "source_url": "https://www.dramexchange.com/Price/NationalContractFlashDetail",
           "last_update": "2026-10-30 10:00:00",
           "yoy_status": "확인",
@@ -244,7 +244,7 @@
         {
           "label": "OEM SSD",
           "certainty_status": "지연/불일치 있음",
-          "query_source": "2026-12-04 06:03 KST · DRAMeXchange HomePrice PCC",
+          "query_source": "2026-12-04 19:43 KST · DRAMeXchange HomePrice PCC",
           "source_url": "https://www.dramexchange.com/Price/PCClientOEMSSD",
           "last_update": "2026-08-05 11:00:00",
           "yoy_status": "현재 직접치 부족",
@@ -254,7 +254,7 @@
         {
           "label": "SSD street",
           "certainty_status": "확인",
-          "query_source": "2026-12-04 06:03 KST · DRAMeXchange HomePrice SSD",
+          "query_source": "2026-12-04 19:43 KST · DRAMeXchange HomePrice SSD",
           "source_url": "https://www.dramexchange.com/Price/SSD_Street",
           "last_update": "2026-11-27 13:00:00",
           "yoy_status": "전년 직접치 부족",
@@ -264,7 +264,7 @@
         {
           "label": "소매 메모리",
           "certainty_status": "확인 불가",
-          "query_source": "2026-12-04 06:03 KST · Danawa prod 가격비교 · 삼성전자 DDR5-5600 32GB",
+          "query_source": "2026-12-04 19:43 KST · Danawa prod 가격비교 · 삼성전자 DDR5-5600 32GB",
           "source_url": "https://prod.danawa.com/info/?pcode=20644043",
           "last_update": "확인 불가: HTTPError",
           "yoy_status": "현재 직접치 부족",
@@ -274,7 +274,7 @@
         {
           "label": "소매 HDD",
           "certainty_status": "확인 불가",
-          "query_source": "2026-12-04 06:03 KST · Danawa prod 가격비교 · Seagate BarraCuda 8TB",
+          "query_source": "2026-12-04 19:43 KST · Danawa prod 가격비교 · Seagate BarraCuda 8TB",
           "source_url": "https://prod.danawa.com/info/?pcode=5764992",
           "last_update": "확인 불가: HTTPError",
           "yoy_status": "현재 직접치 부족",
@@ -284,7 +284,7 @@
         {
           "label": "소매 SSD",
           "certainty_status": "확인 불가",
-          "query_source": "2026-12-04 06:03 KST · Danawa prod 가격비교 · Samsung 990 PRO 1TB",
+          "query_source": "2026-12-04 19:43 KST · Danawa prod 가격비교 · Samsung 990 PRO 1TB",
           "source_url": "https://prod.danawa.com/info/?pcode=18297002",
           "last_update": "확인 불가: HTTPError",
           "yoy_status": "현재 직접치 부족",
@@ -309,8 +309,8 @@
       {
         "label": "DDR4",
         "group": "DRAM",
-        "yoy_pct": 58.87096774193547,
-        "recent_direct_change_pct": -6.04133545310016,
+        "yoy_pct": 58.06451612903225,
+        "recent_direct_change_pct": -6.518282988871227,
         "trend_points": 14,
         "expected_verdict": "둔화",
         "audit_expected": "둔화",
@@ -320,8 +320,8 @@
       {
         "label": "DDR5",
         "group": "DRAM",
-        "yoy_pct": 121.39520753427257,
-        "recent_direct_change_pct": -3.9016269141378457,
+        "yoy_pct": 119.62176736414385,
+        "recent_direct_change_pct": -4.671402904379651,
         "trend_points": 14,
         "expected_verdict": "둔화",
         "audit_expected": "둔화",
@@ -471,9 +471,9 @@
       "width": 1400,
       "height": 2100,
       "mean": [
-        218.40572585034013,
-        218.01663639455782,
-        215.84713333333335
+        218.40445918367348,
+        218.01525918367346,
+        215.84562585034013
       ],
       "channel_ranges": [
         240,
